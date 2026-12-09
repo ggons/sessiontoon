@@ -1,0 +1,43 @@
+{
+  "title": "What happens when you log in",
+  "panels": [
+    { "caption": "From the frontend",
+      "cast": [
+        { "who": "me", "mood": "thinking", "say": "Login is one fetch call, right?" },
+        { "who": "ai", "mood": "proud", "say": "Let me show you the server side" }
+      ] },
+    { "caption": "1. Request",
+      "narration": "Sent over HTTPS: nobody on the way can read it",
+      "cast": [
+        { "who": "browser", "name": "Browser", "mood": "happy", "say": "Logging this person in!" },
+        { "who": "server", "name": "Server", "mood": "flat" }
+      ],
+      "arrow": { "from": "browser", "to": "server", "label": "email+pw" } },
+    { "caption": "2. Look up",
+      "cast": [
+        { "who": "server", "name": "Server", "mood": "thinking", "say": "Is this email here?" },
+        { "who": "db", "name": "DB", "mood": "happy", "say": "Yes. I keep a hash, not the password" }
+      ],
+      "arrow": { "from": "server", "to": "db", "label": "email?" } },
+    { "caption": "3. Compare",
+      "narration": "Passwords are never stored. The input is hashed the same way and compared",
+      "props": ["key"],
+      "cast": [
+        { "who": "server", "name": "Server", "mood": "proud", "say": "Same hash! It's really you" }
+      ] },
+    { "caption": "4. A pass",
+      "narration": "Logged in = a cookie. Set as HttpOnly, page scripts can't read it",
+      "props": ["cookie"],
+      "cast": [
+        { "who": "server", "name": "Server", "mood": "happy", "say": "Keep this with you" },
+        { "who": "browser", "name": "Browser", "mood": "happy" }
+      ],
+      "arrow": { "from": "server", "to": "browser", "label": "cookie" } },
+    { "caption": "Every request after",
+      "cast": [
+        { "who": "browser", "name": "Browser", "mood": "flat", "say": "My orders, please" },
+        { "who": "server", "name": "Server", "mood": "proud", "say": "Cookie checks out. Here" }
+      ],
+      "arrow": { "from": "browser", "to": "server", "label": "+cookie" } }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Works on my machine",
+  "panels": [
+    { "caption": "Monday, 6 p.m.",
+      "me": { "mood": "happy", "say": "Add a dark mode, please" },
+      "ai": { "mood": "proud", "say": "Done! Tested and working." } },
+    { "caption": "Five minutes later",
+      "me": { "mood": "surprised", "say": "Why is the text black on black?" },
+      "ai": { "mood": "sweat", "say": "…I tested light mode." } },
+    { "caption": "Second try", "props": ["clock"],
+      "me": { "mood": "flat", "say": "Test it in dark mode. Show me." },
+      "ai": { "mood": "thinking", "say": "Taking screenshots of both." } },
+    { "caption": "Finally", "props": ["check", "coffee"], "first": "ai",
+      "ai": { "mood": "proud", "say": "Both modes checked!" },
+      "me": { "mood": "tired", "say": "It's 2 a.m." } }
+  ]
+}

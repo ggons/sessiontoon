@@ -1,0 +1,18 @@
+{
+  "name": "sessiontoon",
+  "version": "0.2.0",
+  "description": "Explains the agent's work, any topic, or a moment from your sessions as an easy comic drawn with code",
+  "author": {
+    "name": "ggons",
+    "url": "https://github.com/ggons"
+  },
+  "license": "MIT",
+  "keywords": [
+    "comic",
+    "fun",
+    "svg",
+    "sessions"
+  ],
+  "homepage": "https://github.com/ggons/sessiontoon",
+  "repository": "https://github.com/ggons/sessiontoon"
+}

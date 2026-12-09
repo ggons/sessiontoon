@@ -1,0 +1,15 @@
+{
+  "name": "sessiontoon",
+  "description": "Ask your agent how it did something, get a comic",
+  "owner": {
+    "name": "ggons",
+    "url": "https://github.com/ggons"
+  },
+  "plugins": [
+    {
+      "name": "sessiontoon",
+      "source": "./",
+      "description": "Explains the agent's work, any topic, or a moment from your sessions as an easy comic drawn with code"
+    }
+  ]
+}

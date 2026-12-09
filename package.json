@@ -1,0 +1,35 @@
+{
+  "name": "sessiontoon",
+  "version": "0.2.0",
+  "description": "Ask your AI agent how it did something and get the answer as a comic. Explains work, topics or session moments as easy comics drawn with code (SVG, no dependencies).",
+  "type": "module",
+  "files": [
+    "skills/sessiontoon"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "comic",
+    "explain",
+    "claude-code",
+    "codex",
+    "agent-skills",
+    "svg",
+    "webtoon",
+    "learning"
+  ],
+  "author": "ggons",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ggons/sessiontoon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ggons/sessiontoon/issues"
+  },
+  "homepage": "https://github.com/ggons/sessiontoon#readme"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "로그인 API, 서버에서는 무슨 일이?",
+  "panels": [
+    { "caption": "프론트에서 보면",
+      "cast": [
+        { "who": "me", "mood": "thinking", "say": "로그인은 fetch 한 줄이잖아?" },
+        { "who": "ai", "mood": "proud", "say": "서버 안을 보여 드릴게요" }
+      ] },
+    { "caption": "① 요청",
+      "narration": "HTTPS라서 가는 길에서는 아무도 못 봐요",
+      "cast": [
+        { "who": "browser", "name": "브라우저", "mood": "happy", "say": "이 사람 로그인할게요!" },
+        { "who": "server", "name": "서버", "mood": "flat" }
+      ],
+      "arrow": { "from": "browser", "to": "server", "label": "이메일+비번" } },
+    { "caption": "② 찾기",
+      "cast": [
+        { "who": "server", "name": "서버", "mood": "thinking", "say": "이 이메일 가입돼 있어?" },
+        { "who": "db", "name": "DB", "mood": "happy", "say": "있어요. 비번 대신 해시만 있어요" }
+      ],
+      "arrow": { "from": "server", "to": "db", "label": "이 이메일?" } },
+    { "caption": "③ 비교",
+      "narration": "비번 원본은 저장 안 해요. 입력값을 같은 방식으로 섞어(해시) 비교해요",
+      "props": ["key"],
+      "cast": [
+        { "who": "server", "name": "서버", "mood": "proud", "say": "섞어 보니 같다! 본인 맞네" }
+      ] },
+    { "caption": "④ 출입증",
+      "narration": "로그인 표시는 쿠키로 줘요. HttpOnly로 주면 JS로는 못 읽어요",
+      "props": ["cookie"],
+      "cast": [
+        { "who": "server", "name": "서버", "mood": "happy", "say": "이거 들고 다니세요" },
+        { "who": "browser", "name": "브라우저", "mood": "happy" }
+      ],
+      "arrow": { "from": "server", "to": "browser", "label": "쿠키" } },
+    { "caption": "다음 요청부터",
+      "cast": [
+        { "who": "browser", "name": "브라우저", "mood": "flat", "say": "내 주문 목록 주세요" },
+        { "who": "server", "name": "서버", "mood": "proud", "say": "쿠키 확인! 여기요" }
+      ],
+      "arrow": { "from": "browser", "to": "server", "label": "쿠키 첨부" } }
+  ]
+}
